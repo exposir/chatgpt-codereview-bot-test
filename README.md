@@ -1,5 +1,7 @@
 # chatgpt-codereview-bot-test
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 test ai
 
 Doesn't seem to work when there are a lot of modifications
